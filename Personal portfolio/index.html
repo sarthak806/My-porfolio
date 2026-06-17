@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Sarthak Pandey</title>
+  <meta name="description" content="A clean beginner-friendly portfolio website built with HTML, CSS, and JavaScript." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-a" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-b" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#hero">S</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#playground">Playground</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-copy reveal">
+        
+        <h1>Sarthak Pandey</h1>
+        <p class="role">Frontend Developer | UI Learner | Problem Solver</p>
+        <p class="hero-text">
+          I build clean, responsive websites with HTML, CSS, and JavaScript.
+          This portfolio follows a simple structure so visitors can quickly understand who I am and what I make.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <aside class="hero-card reveal" aria-label="Quick profile card">
+        <div class="avatar">S</div>
+        <ul class="profile-list">
+          <li><span>Name</span><strong>Sarthak Pandey</strong></li>
+          <li><span>Role</span><strong>Frontend Developer</strong></li>
+          <li><span>Location</span><strong>Bhopal</strong></li>
+          <li><span>Status</span><span id="liveWeather"><span class="live-badge"></span> Loading...</span></li>
+          <li><span>Skills</span><strong>HTML, CSS Tailwind, JavaScript, React, MYSQL</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="section panel reveal" id="about">
+      <div class="section-heading">
+        <p class="section-kicker">2. About Me</p>
+        <h2>Short bio, background, and what I’m building.</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          I’m a beginner web developer learning how to design and build useful websites. I enjoy creating simple,
+          readable interfaces and improving them with small details like motion, spacing, and hover feedback.
+        </p>
+        <p>
+          Right now I’m focusing on responsive layouts, semantic HTML, modern CSS, and JavaScript interactions.
+          My goal is to keep learning through small projects and build a portfolio that clearly shows progress.
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <div class="section-heading">
+        <p class="section-kicker">3. Skills</p>
+        <h2>Core tools and basics I use.</h2>
+      </div>
+      <div class="chips">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">Flexbox</span>
+        <span class="chip">Grid</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Responsive Design</span>
+        <span class="chip">Git / GitHub</span>
+      </div>
+    </section>
+
+    <section class="section panel reveal" id="projects">
+      <div class="section-heading">
+        <p class="section-kicker">4. Projects</p>
+        <h2>Selected work that shows what I can build.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Featured</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Wether App</h3>
+          <p>A responsive page which show the live temperature wind speed news and all.</p>
+          <div class="project-links">
+           
+            <a href="https://github.com/sarthak806/weather-app/tree/main/Weather%20App">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">UI</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Chat Up</h3>
+          <p>A  Realtime messaging app with the end to end encryption and grate UI.</p>
+          <div class="project-links">
+            
+            <a href="https://github.com/sarthak806/ChatUp">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Java Script</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Currency Converter</h3>
+          <p>This site is with a simple ui and for bascic currency convertion to practice my web dev skills.</p>
+          <div class="project-links">
+            
+            <a href="https://github.com/sarthak806/Currency-Converter">GitHub</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- GitHub Live Showcase -->
+      <div class="github-section">
+        <div class="github-header-group">
+          <h3>Latest from GitHub</h3>
+          <a href="https://github.com/sarthak806" target="_blank" rel="noreferrer" class="github-username-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            @sarthak806
+          </a>
+        </div>
+        <div class="github-grid" id="githubGrid">
+          <p style="grid-column: 1/-1; text-align: center; color: var(--muted); padding: 20px 0;">Connecting to GitHub API...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel reveal" id="playground">
+      <div class="section-heading">
+        <p class="section-kicker">5. Playground</p>
+        <h2>Live Interactive Tools</h2>
+      </div>
+      <div class="playground-grid">
+        <div class="playground-card converter-card">
+          <h3>Live Currency Converter</h3>
+          <p class="card-desc" style="color: var(--muted); margin-bottom: 20px;">Convert values instantly utilizing real-time exchange rates.</p>
+          
+          <div class="converter-form">
+            <div class="input-group">
+              <input type="number" id="converterAmount" value="1" min="0.01" step="any" aria-label="Amount to convert">
+              <select id="converterFrom" aria-label="From Currency">
+                <option value="USD" selected>USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="INR">INR</option>
+                <option value="JPY">JPY</option>
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+              </select>
+            </div>
+            
+            <button type="button" class="converter-swap-btn" id="converterSwap" title="Swap Currencies">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/></svg>
+            </button>
+
+            <div class="input-group">
+              <input type="text" id="converterResult" readonly aria-label="Converted result" placeholder="Result">
+              <select id="converterTo" aria-label="To Currency">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="INR" selected>INR</option>
+                <option value="JPY">JPY</option>
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+              </select>
+            </div>
+            
+            <div class="rate-info" id="rateInfo">Loading latest exchange rates...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <div class="section-heading">
+        <p class="section-kicker">6. Contact</p>
+        <h2>Let’s connect.</h2>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="sarthakpandey346@gmail.com">
+          <span>Email</span>
+          <strong>sarthakpandey346@gmail.com</strong>
+        </a>
+        <a class="contact-card" href="https://github.com/sarthak806" target="_blank" rel="noreferrer">
+          <span>GitHub</span>
+          <strong>My Github </strong>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/sarthak-pandey-967463272/" target="_blank" rel="noreferrer">
+          <span>LinkedIn</span>
+          <strong>My-Linkdin </strong>
+        </a>
+        <a class="contact-card" href="#" id="viewResumeLink" aria-label="Open interactive resume">
+          <span>Resume</span>
+          <strong>Open Resume</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <p class="section-divider">Optional extras after the basics are done</p>
+      <div class="extras-grid">
+        <button class="extra-card" type="button" id="themeCycleBtn">Color Theme: Default</button>
+        <button class="extra-card" type="button" id="viewResumeBtn">Interactive Resume</button>
+        <button class="extra-card" type="button" id="backToTopBtn">Back to Top</button>
+      </div>
+    </section>
+
+    <section class="section panel stack-note reveal">
+      <div class="section-heading center">
+        <p class="section-kicker">Suggested Tech Stack</p>
+        <h2>HTML, CSS, JavaScript, and free hosting.</h2>
+      </div>
+      <p class="stack-text">Build the 5 core sections first. Deploy early. Polish later.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed for a beginner portfolio structure with hover effects, motion, and responsive behavior.</p>
+  </footer>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-overlay" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3 id="resumeModalTitle">Interactive Resume</h3>
+        <button class="modal-close-btn" id="closeResume" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="resume-sheet">
+          <div class="resume-header-block">
+            <h4>Sarthak Pandey</h4>
+            <div class="resume-meta">
+              <span>Bhopal, MP, India</span>
+              <span>sarthakpandey346@gmail.com</span>
+              <span>github.com/sarthak806</span>
+            </div>
+          </div>
+          
+          <div class="resume-section">
+            <h5>Professional Summary</h5>
+            <p style="margin: 0; line-height: 1.6; font-size: 0.95rem;">
+              Enthusiastic and self-motivated Frontend Developer and UI designer with hands-on experience building clean, responsive, and user-centric web applications. Skilled in HTML, CSS/Tailwind, JavaScript, React, and MySQL databases. Passionate about learning modern web patterns and crafting excellent visual experiences.
+            </p>
+          </div>
+
+          <div class="resume-section">
+            <h5>Technical Skills</h5>
+            <div class="resume-skills-grid">
+              <span class="resume-skill-tag">HTML5 &amp; CSS3</span>
+              <span class="resume-skill-tag">JavaScript (ES6+)</span>
+              <span class="resume-skill-tag">Tailwind CSS</span>
+              <span class="resume-skill-tag">React.js</span>
+              <span class="resume-skill-tag">MySQL</span>
+              <span class="resume-skill-tag">Git &amp; GitHub</span>
+              <span class="resume-skill-tag">Responsive Design</span>
+              <span class="resume-skill-tag">UI/UX Basics</span>
+            </div>
+          </div>
+
+          <div class="resume-section">
+            <h5>Key Projects</h5>
+            <div class="resume-item">
+              <div class="resume-item-title">
+                <span>Weather Application</span>
+                <span>2026</span>
+              </div>
+              <div class="resume-item-subtitle">Responsive weather dashboard displaying real-time metrics and wind speeds.</div>
+            </div>
+            <div class="resume-item">
+              <div class="resume-item-title">
+                <span>ChatUp (Realtime Messaging)</span>
+                <span>2026</span>
+              </div>
+              <div class="resume-item-subtitle">End-to-end encrypted chat web application featuring clean, modern glassmorphic interface.</div>
+            </div>
+            <div class="resume-item">
+              <div class="resume-item-title">
+                <span>Currency Converter Tool</span>
+                <span>2026</span>
+              </div>
+              <div class="resume-item-subtitle">Practical tool leveraging external conversion rates APIs to handle instant swap and calculation.</div>
+            </div>
+          </div>
+
+          <div class="resume-section">
+            <h5>Education</h5>
+            <div class="resume-item">
+              <div class="resume-item-title">
+                <span>Bachelor of Computer Application (BCA) / Tech Studies</span>
+                <span>Bhopal, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="printResume">Print Resume</button>
+        <button class="btn btn-primary" id="closeResumeFooter">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
